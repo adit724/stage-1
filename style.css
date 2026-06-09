@@ -1,0 +1,15 @@
+.judul {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.bg-sec {
+    background-color: rgb(192, 197, 201);
+    border-radius: 30px;
+    border: 10px;
+    border-color: black;
+    padding-left: 1cm;
+    margin-left: 10px;
+    margin-right: 10px;
+}
